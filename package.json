@@ -1,11 +1,11 @@
 {
-  "name": "memory-bank-server",
+  "name": "@iflow-mcp/dazeb-memory-bank-server",
   "version": "0.1.0",
   "description": "MCP server for persistent project context management",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "memory-bank-server": "./build/index.js"
+    "iflow-mcp_dazeb-memory-bank-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
